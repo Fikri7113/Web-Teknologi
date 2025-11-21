@@ -7,8 +7,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
-      <body className={`${lusitana.className} antialiased`}>{children}</body>
-    </html>
+    <div className={`${lusitana.className} antialiased`}>
+      {children}
+    </div>
   );
 }
